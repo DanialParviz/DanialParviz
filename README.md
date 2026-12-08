@@ -1,181 +1,116 @@
 <h1 align="center">Danial Parviz</h1>
 
 <p align="center">
-  <b>Computer Engineering @ UT Dallas</b> · Class of May 2027 · NASA L'SPACE Alumnus<br>
-  Embedded systems · FPGA acceleration · Avionics · Hardware-software integration
+  <b>Computer Engineering, UT Dallas</b> · Expected May 2027 · NASA L'SPACE alumnus<br>
+  Embedded systems · FPGA acceleration · Avionics · Edge AI
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danial-parviz-5075a2212/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:dxp210034@utdallas.edu"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Seeking-Summer%202027%20Internships%20%26%20Full--Time-2ea44f?style=flat-square" alt="Seeking">
+  <img src="https://img.shields.io/badge/Seeking-Internships%20%26%20Full--Time-2ea44f?style=flat-square" alt="Seeking internships and full-time roles">
 </p>
 
 ---
 
-## 👋 About
+## About
 
-Senior Computer Engineering student who works where hardware meets software: FPGA accelerator
-runtimes, flight avionics, rover electronics, and embedded AI. I'm looking for **Summer 2027
-internships and full-time roles** in embedded systems, FPGA engineering, avionics, and
-aerospace/defense.
+Computer engineering student who works where hardware meets software: FPGA accelerator runtimes, flight avionics,
+rover electronics, and AI that runs on the device. Based in Plano, TX, U.S. citizen. I'm looking for internships and
+full-time roles in embedded systems, FPGA and digital design, avionics, and aerospace and defense.
 
-## 🔭 Currently working on
+## Featured repositories
 
-| | Project | Where |
-|---|---|---|
-| 🔧 | Python runtime for a Zynq UltraScale+ FPGA accelerator *(private lab repo)* | EACAS Lab, UTD |
-| 🚀 | Level 3 rocket flight computer and GPS/LoRa telemetry | AIAA Comet Rocketry |
-| 🕶️ | Offline AI smart-glasses navigation system for the visually impaired | Senior Design (Blind Assistance Navigator) |
-| 🔒 | Open-source MCP server security scanner | GDSC sprint team |
-| 🌐 | Raspberry Pi 5 edge AI/IoT system: sensors, TinyML, face recognition, local SLM agent, AWS | UTD IoT Laboratory |
-
----
-
-## 🔬 Research
-
-### EACAS Lab, UT Dallas · Undergraduate Research Assistant
-*Efficient AI Computing and Accelerator Systems, under Dr. Mohamed Ibrahim*
-
-- Lead the **ARM-side Python runtime** and a **software mock backend** (register file, kernel-load state machine, DMA loopback, failure injection) for a Zynq UltraScale+ ZCU102 FPGA accelerator used in a real-time turbulence digital twin: AXI4-Lite register access, DMA (MM2S/S2MM) data movement, kernel table loading, and failure-injection testing decoupled from physical hardware
-- **8 pull requests, 2,500+ lines** of production Python; test suite grown from **0 to 30** unit and integration tests; numerical validation against **DOLFIN (FEniCS)** and **Incompact3d** at **2×10⁻⁵ relative L2 tolerance**
-- Transitioning with the lab's **Fall 2026 pivot** to an event-triggered turbulence digital twin direction — co-authoring **RAPHAT**, a research manuscript targeting DAC on a reconfigurable FPGA architecture that derives its kernels directly from the governing PDE and reconfigures on-device as the physical system changes state
-- Conducted a literature review of FPGA-accelerated PDE solvers (spectral/FFT methods, lattice Boltzmann, algebraic multigrid, dynamic partial reconfiguration) and synthesized a state-transition-to-hardware-mechanism mapping informing the paper's reconfigurable datapath and hardware co-design
-
-*Code lives in a private lab repository; the team is working toward publication.*
+| Repository | What it is |
+|---|---|
+| [seeking-epsilon](https://github.com/DanialParviz/seeking-epsilon) | Offline research assistant: a small local model picks the tool, Python computes every number, and a verifier audits event studies and backtests for look-ahead bias, split overlap, and missing costs. Prototype; model and real-data results pending. |
+| [iot-edge-ai-capstone](https://github.com/DanialParviz/iot-edge-ai-capstone) | Raspberry Pi 5 edge AI and IoT system: sensors, TinyML, face recognition, a local Qwen2.5-3B agent, and AWS IoT Core. |
+| [aquarius-cdh-design](https://github.com/DanialParviz/aquarius-cdh-design) | Command and data handling design for a lunar south pole rover (NASA L'SPACE). A concept study, not endorsed by NASA. |
+| [rocket-flight-sim](https://github.com/DanialParviz/rocket-flight-sim) | 6-DOF rocket flight simulation with Monte Carlo dispersion analysis. |
+| [l1-avionics-reference](https://github.com/DanialParviz/l1-avionics-reference) | Clean, CI-tested reimplementation of the L1 avionics firmware architecture on synthetic data. Not flight data. |
+| [48-bit-harvard-risc-processor](https://github.com/DanialParviz/48-bit-harvard-risc-processor) | Multi-cycle Harvard processor in SystemVerilog: custom 30-bit ISA, 48-bit datapath, self-checking testbench (6 of 6 checks). |
 
 ---
 
-## 🚀 Aerospace & NASA
+## Experience
 
-### AIAA Comet Rocketry · UT Dallas
+### EACAS Lab, UT Dallas · Undergraduate Research Assistant · Jun 2026 – Present
+*FPGA accelerators for a real-time turbulence digital twin, under Dr. Mohamed Ibrahim*
 
-**Flight Computer & GPS Systems Engineer** · Sep 2024 – Present
-- Led end-to-end avionics for a high-powered **L1 certification rocket**: full ESP32 subsystem from schematic to flight validation, multi-rail PCB power distribution, SMT assembly, and hardware bring-up — deterministic bare-metal C++ firmware achieving **50 Hz acquisition, <2 ms jitter**, BMP280 altimeter over I2C, SPI microSD logging of 20+ flight parameters through apogee and recovery
-- Advanced to the team's current **L3 program**, researching and proposing an upgraded flight computer around the **STM32H743 (Cortex-M7)**: hardware FPU for Kalman-filter sensor fusion, integrated FDCAN, and dedicated SPI buses to move sensors off a shared I2C bus
-- Sensor suite selection, **IREC 2026 DTEG** compliance analysis, CAN bus architecture (CANaerospace), and FreeRTOS firmware planning
-- GPS telemetry and long-range **LoRa** ground-station communication for real-time tracking and recovery, across both rocket programs
+- Co-developed a float32 2D spectral accelerator on a Zynq UltraScale+ ZCU102 (AMD XFFT core plus kernel multiplication over AXI-Stream). The 256×64 path passed simulation, synthesis, implementation, and golden comparison for four operations; the 640×96 build awaits final validation.
+- Built a SystemVerilog and Python verification harness (relative L2 error ≤ 2.36×10⁻⁷ across four cases). In simulation, a streaming architecture ran **6.10×** faster than burst mode and dual engines added **1.27×**, about 180 field operations per second at 100 MHz (excluding PS and DMA overhead).
+- Own the ARM-side Python runtime (AXI4-Lite registers, DMA, kernel loading, typed errors) and a software mock backend with failure injection: **8 pull requests, 2,500+ lines**, tests grown from **0 to 30**, validated against DOLFIN/FEniCS and Incompact3d to **2×10⁻⁵** relative L2, with zero regressions through a mid-project data-format change.
+- Co-authoring **RAPHAT**, a DAC-targeted manuscript on reconfigurable FPGA architectures for digital twins. Wrote the literature review of FPGA-accelerated PDE solvers (spectral/FFT, lattice Boltzmann, algebraic multigrid, dynamic partial reconfiguration).
 
-**Flight Simulation Engineer** · Mar 2026 – Sep 2026
-- **6-DOF trajectory simulation** (RocketPy) predicting apogee within **2%** for a 10,000 ft Spaceport America Cup rocket
-- **Monte Carlo dispersion analysis** across 1,000+ iterations
-- Backwards-physics engine for optimal **airbrake deployment**; ANSYS Fluent CFD drag data turned into lookup tables for the flight computer
-- Python multiprocessing framework that cut design iteration time by **75%**
+*Code lives in a private lab repository.*
 
-### NASA Lunabotics Challenge · Electrical Systems Engineer
-- Architected the rover's **triple 3S LiPo power distribution** and voltage regulation for drivebase, compute, and sensors
-- Designed the electrical enclosure for a Jetson Nano and ESP32 control electronics, from schematic through 3D model to physical build
-- Built the **CAN bus** link from the ESP32 to dual SPARK MAX motor controllers; traded a custom transceiver PCB for a manufactured chip to protect the supply chain against tariff constraints
-- Diagnosed and corrected a reversed-polarity wiring fault; led integration and power budgeting; co-authored the NASA **Systems Engineering Paper** and Robot Data Report
+### NASA L'SPACE Mission Concept Academy · CDH Systems Engineer · May – Aug 2026
+*Aquarius lunar south pole rover, one of two CDH engineers*
 
-### NASA L'SPACE Mission Concept Academy · CDH Systems Engineer
-*Lunar south pole rover mission (Aquarius)*
-- Designed the full command and data handling architecture through four gate reviews (MCR, SRR, MDR, PDR)
-- Trade study of **RAD750, LEON4FT, and SpaceCube Mini**; selected the RAD750 for radiation hardness and flight heritage
-- Traceable requirements (64 GB storage, 256 kbps X-band downlink, redundant fault recovery); X-band telecom with a **MIL-STD-1553** dual-redundant bus
+- Co-designed the command and data handling subsystem through four gate reviews (MCR, SRR, MDR, PDR): a primary and cold standby **RAD750** flight computer pair, 64 GB redundant NAND flash, X-band telecom (256 kbps), and a **MIL-STD-1553** bus.
+- Ran the RAD750 vs. LEON4FT vs. SpaceCube Mini trade study. Co-wrote requirements CDH-1 to CDH-5 and a Phase C/D verification plan (radiation test, 64 GB write/read, 1553 compatibility, failover).
+- Contributed to the procurement and integration plan (component lead times of 3 to 18 months against a $250M mission cap and a Dec 1, 2028 integration date).
+- *Figures such as 7.2 kg, 35 W, and TRL 7 are design targets; this was a design study and nothing was built or tested.*
 
----
+### AIAA Comet Rocketry, UT Dallas · Sep 2024 – Present
+**Flight Computer & GPS Systems Engineer**
+- Designed L1 avionics from schematic to flight validation: ESP32 flight computer, multi-rail power, SMT assembly, and bring-up with oscilloscope and logic analyzer. Bare-metal C++ firmware achieved **50 Hz** sensor acquisition with **<2 ms jitter**, logging 20+ flight parameters over SPI to microSD.
+- Developing the L3 flight computer for IREC 2026: **STM32H743** (hardware FPU for Kalman filtering, dual FDCAN) replacing the ESP32-S3, with GPS/LoRa telemetry and FreeRTOS scheduling in planning.
 
-## 🧠 Embedded AI & Software
+**Flight Simulation Engineer** · Mar – Sep 2026
+- 6-DOF trajectory simulation (RocketPy) predicting apogee within **2%** of a 10,000 ft target, with a 1,000+ iteration Monte Carlo and ANSYS Fluent drag tables. A Python multiprocessing framework cut design iteration time by **75%**.
 
-**Senior Design · Embedded AI & Systems Engineer — Blind Assistance Navigator**
-Offline-first AI smart-glasses navigation system for individuals with visual impairments. Designing a modular wearable (NVIDIA Jetson Orin Nano, FPGA acceleration, stereo-depth cameras, custom STM32 hardware) with a real-time perception pipeline (PyTorch, CUDA, TensorRT) fusing object detection, depth estimation, ToF proximity sensing, IMU, and GPS. Exploring quantized vision-language models for offline scene understanding, and planning FPGA-based depth-map filtering (Vitis HLS/RTL) benchmarked against a CPU baseline. 6-person interdisciplinary team.
+### UTD IoT Laboratory · IoT & Edge AI Systems Engineer · Sep – Nov 2026
+*3-person team*
+- Built a Raspberry Pi 5 smart room (VL53L0X, BME680, IMX708) over a local Mosquitto MQTT broker (6 topics) with TinyDB, AWS IoT Core to DynamoDB, a CloudWatch dashboard, and Discord alerts. Local sensing and actuator control keep working without internet.
+- Ran face recognition (YuNet, EdgeFace XS) and a local Qwen2.5-3B agent (llama.cpp) behind a deterministic safety layer: **5 of 6** AI decisions matched the rules, and face match scores were 0.81 to 0.94 for known faces vs. 0.20 to 0.45 for unknown (small test set, not a benchmark).
 
-**IoT & Edge AI Systems Engineer** · UTD IoT Laboratory — 3-person team
-Raspberry Pi 5 edge AI/IoT system reading distance (VL53L0X), temperature (BME680), and camera (IMX708) data, deciding locally, and syncing to AWS.
-- Sensors → **TinyDB** local storage → local **Mosquitto MQTT** broker (GPIO LED actuators + Discord alerts, fully offline-capable) and **AWS IoT Core** (mTLS) → **DynamoDB**
-- On-device **TinyML** object detection (EfficientDet-Lite0/MediaPipe) and face recognition (YuNet + EdgeFace XS, PyTorch), published to AWS alongside raw telemetry
-- Combined AI agent running a local **Qwen2.5-3B** SLM (**llama.cpp**) that reads recent sensor/vision records and writes a human-readable system summary — Python keeps all exact counts/math, the model only writes sentences
-- Prototyped **LangChain/LangGraph** tool-calling agents as a next step toward an on-device agent; designed an offline-resilience queue so local sensing and actuator control keep working without internet
-- 15-week capstone, live demo and technical poster; private team repo
-
-**MCP Security Scanner** · GDSC sprint team
-Open-source CLI scanner for Model Context Protocol servers: over-privileged tool permission detection, severity scoring, **SARIF output** for GitHub Code Scanning, and a labeled benchmark corpus of intentionally vulnerable servers.
-
-**Critique AI** · Backend engineer
-AI writing-feedback tool that helps students improve without rewriting for them. Built the Gemini integration, the `/api/analyze` endpoint (retries, validation), and the `/api/extract` PDF/Word extraction endpoint.
+### NASA Lunabotics, UT Dallas · Electrical Systems Engineer · Spring 2026 – Present
+- Architected rover power (triple 3S 10Ah LiPo bank, distribution panel, regulation) and a CAN bus from the ESP32 to dual SPARK MAX motor controllers, using a manufactured transceiver chip over a custom PCB under tariff constraints.
+- Corrected a reversed-polarity wiring fault; co-authored the NASA Systems Engineering Paper and Robot Data Report ahead of a live demonstration at Kennedy Space Center.
 
 ---
 
-## ⚡ Digital & Power Design
+## Projects
 
-**48-bit Harvard RISC Processor** · [repo](https://github.com/DanialParviz/48-bit-harvard-risc-processor)
-Custom 48-bit ISA with a multi-cycle Harvard architecture, 13-bit address bus (8,192 locations), ALU, register file, program counter, and FSM control logic. Verified through RTL simulation and waveform analysis in ModelSim/Vivado.
+**Blind Assistance Navigator** · Senior Design, 6-person team (2 CE, 4 EE) · Oct 2026 – May 2027
+AI smart glasses for blind and low vision users: Jetson Orin Nano Super with OAK-D Lite stereo depth and ROS 2, plus an independent STM32F411 and VL53L5CX time-of-flight safety path that keeps warning if the Jetson fails. I co-authored the verification plan (a 14-row matrix, 7 baseline-vs-enhanced experiments, hardware-in-the-loop and fault-injection tests). *Current figures are design targets; nothing has been measured yet.*
 
-**Wind Energy Power Electronics** · UTD Wind Energy Club
-Three-phase AC-DC rectifier for a wind generator load side: LC filter modeling in LTSpice, MOSFET high-current load switching, and Altium PCB layout, validated with oscilloscope measurements.
+**MCP Security Scanner** · Google Developer Student Groups, Team ML-1 · Sep – Nov 2026
+Open-source security scanner for Model Context Protocol servers. I built the connector, manifest layer, and CLI (console, JSON, and SARIF 2.1.0 output for GitHub Code Scanning). On the team's own benchmark of 9 vulnerable servers: recall 1.00, precision 0.82, with zero findings on 36 tools from 3 public servers. *The corpus is the team's own, so this is not an independent evaluation.*
 
----
+**Offline Document Q&A Assistant (RAG)** · UT Dallas CE 4201
+Fully local retrieval-augmented generation (Llama 3.2 3B, ChromaDB, LangGraph) over a 53-page sensor datasheet with page citations. A persistent vector store cut load time from 3.34 s to 0.05 s, and table-aware parsing raised correctness from 85% to 100% on a 13-question test set (precision moved from 52% to 56%, and the citation rate fell from 92% to 75%).
 
-## 🛠️ Tech Stack
+**Critique AI** · Google Developer Student Groups · Feb – May 2026
+AI assignment-feedback tool (team project). I built the Gemini-backed `/api/analyze` endpoint (up to 3 attempts with backoff, 400/429/500 handling) and the `/api/extract` PDF and Word extraction endpoint (10 MB cap, 415 on unsupported types).
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Verilog](https://img.shields.io/badge/Verilog%20%2F%20SystemVerilog-8A2BE2?style=flat-square)
-![VHDL](https://img.shields.io/badge/VHDL-5C6BC0?style=flat-square)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-**FPGA & Digital**
-![Vivado](https://img.shields.io/badge/Vivado-E4002B?style=flat-square)
-![Vitis HLS](https://img.shields.io/badge/Vitis%20HLS-E4002B?style=flat-square)
-![ModelSim](https://img.shields.io/badge/ModelSim-1F6FEB?style=flat-square)
-![Zynq](https://img.shields.io/badge/Zynq%20UltraScale%2B-ED1C24?style=flat-square)
-![PYNQ](https://img.shields.io/badge/PYNQ-F7931E?style=flat-square)
-![AXI4-Lite](https://img.shields.io/badge/AXI4--Lite%20%2F%20DMA-555?style=flat-square)
-
-**AI & Edge Inference**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![VLMs](https://img.shields.io/badge/Vision--Language%20Models-555?style=flat-square)
-
-**Embedded**
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![STM32H743](https://img.shields.io/badge/STM32H743-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![Jetson](https://img.shields.io/badge/Jetson%20Orin%20Nano%20%2F%20Nano-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Embedded Linux](https://img.shields.io/badge/Embedded%20Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-6DB33F?style=flat-square)
-
-**Protocols:** `SPI` · `I2C` · `UART` · `CAN` · `FDCAN` · `LoRa` · `MQTT` · `MIL-STD-1553`
-
-**PCB & Analysis**
-![Altium](https://img.shields.io/badge/Altium-F5A800?style=flat-square)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-![LTSpice](https://img.shields.io/badge/LTSpice-444?style=flat-square)
-![ANSYS Fluent](https://img.shields.io/badge/ANSYS%20Fluent-FFB71B?style=flat-square)
-![RocketPy](https://img.shields.io/badge/RocketPy-D33?style=flat-square)
-
-**Software & Cloud**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS IoT](https://img.shields.io/badge/AWS%20IoT%20Core-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT%20%2F%20Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp%20%2F%20Qwen2.5-000000?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain%20%2F%20LangGraph-1C3C3C?style=flat-square)
-![TinyML](https://img.shields.io/badge/TinyML-00ADD8?style=flat-square)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+**Wind Energy Power Conversion** · UTD Wind Energy Club · Sep – Dec 2024
+Load-side three-phase AC-to-DC rectification: LC filter modeled in LTSpice, MOSFET high-current switching, Altium layout, and oscilloscope validation.
 
 ---
 
-## 🏆 Recognition & More
+## Skills
+
+| | |
+|---|---|
+| **Languages** | Python, C/C++, Java, SQL, MATLAB, Bash, Verilog, SystemVerilog, VHDL |
+| **FPGA & digital design** | Vivado, Vitis HLS, ModelSim, Icarus Verilog, AXI4-Lite, AXI-Stream, DMA, Zynq UltraScale+, PYNQ |
+| **Embedded & hardware** | ESP32, STM32, NVIDIA Jetson, Raspberry Pi, Embedded Linux, SPI, I2C, UART, CAN/FDCAN, LoRa, MIL-STD-1553, Altium Designer, KiCad, LTSpice |
+| **AI & edge inference** | PyTorch, llama.cpp, TinyML, RAG, LangGraph, computer vision, Kalman filtering |
+| **Software & cloud** | Git, GitHub Actions, Docker, pytest, AWS IoT Core, DynamoDB, MQTT, Firebase |
+| **Systems engineering** | Requirements, trade studies, verification and validation, mission lifecycle reviews |
+
+## More
 
 - President's Education Award · Certificate of Congressional Recognition
 - Languages: English, Persian (native/bilingual)
-- Co-founder, **UTD Backgammon Club**: campus tournaments and community events
-- Division II collegiate rugby athlete
-- Member, IEEE
+- Member, IEEE · Collegiate rugby athlete
 
 ---
 
 <p align="center">
-  <i>Open to opportunities in embedded systems, FPGA engineering, avionics, and aerospace/defense.</i><br>
+  <i>Open to opportunities in embedded systems, FPGA engineering, avionics, and aerospace and defense.</i><br>
   <a href="https://www.linkedin.com/in/danial-parviz-5075a2212/">LinkedIn</a> ·
   <a href="mailto:dxp210034@utdallas.edu">dxp210034@utdallas.edu</a>
 </p>
