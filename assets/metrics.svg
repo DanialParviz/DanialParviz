@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Key verified metrics">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <style>
+    .card{fill:#0f172a;stroke:#1e293b;stroke-width:1.5}
+    .num{font:700 36px 'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#a)}
+    .lbl{font:600 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e2e8f0}
+    .sub{font:12.5px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#94a3b8}
+  </style>
+  <g>
+    <rect class="card" x="6" y="8" width="188" height="170" rx="14"/>
+    <text class="num" x="24" y="68">6.10×</text>
+    <text class="lbl" x="24" y="104">Streaming vs. burst</text>
+    <text class="sub" x="24" y="126">FPGA FFT accelerator,</text><text class="sub" x="24" y="144">simulated speedup</text>
+
+    <rect class="card" x="206" y="8" width="188" height="170" rx="14"/>
+    <text class="num" x="224" y="68">2.36e-7</text>
+    <text class="lbl" x="224" y="104">Max relative L2 error</text>
+    <text class="sub" x="224" y="126">RTL vs. golden model,</text><text class="sub" x="224" y="144">four test cases</text>
+
+    <rect class="card" x="406" y="8" width="188" height="170" rx="14"/>
+    <text class="num" x="424" y="68">0 → 30</text>
+    <text class="lbl" x="424" y="104">Automated tests</text>
+    <text class="sub" x="424" y="126">8 reviewed PRs,</text><text class="sub" x="424" y="144">2,500+ lines of Python</text>
+
+    <rect class="card" x="606" y="8" width="188" height="170" rx="14"/>
+    <text class="num" x="624" y="68">50 Hz</text>
+    <text class="lbl" x="624" y="104">Flight avionics loop</text>
+    <text class="sub" x="624" y="126">under 2 ms jitter,</text><text class="sub" x="624" y="144">bare-metal C++</text>
+
+    <rect class="card" x="806" y="8" width="188" height="170" rx="14"/>
+    <text class="num" x="824" y="68">−75%</text>
+    <text class="lbl" x="824" y="104">Design iteration time</text>
+    <text class="sub" x="824" y="126">rocket flight-sim</text><text class="sub" x="824" y="144">multiprocessing</text>
+
+    <rect class="card" x="1006" y="8" width="188" height="170" rx="14"/>
+    <text class="num" x="1024" y="68" style="font-size:32px">85→100%</text>
+    <text class="lbl" x="1024" y="104">Local RAG correctness</text>
+    <text class="sub" x="1024" y="126">13-question set,</text><text class="sub" x="1024" y="144">small, not a benchmark</text>
+  </g>
+</svg>

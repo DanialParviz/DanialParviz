@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Danial Parviz, Computer Engineer: embedded systems, FPGA acceleration, avionics, edge AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#101a3a"/><stop offset="1" stop-color="#1b1147"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.45"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+
+  <!-- orbit motif -->
+  <g transform="translate(950 160)" fill="none" stroke-linecap="round">
+    <ellipse rx="190" ry="62" transform="rotate(-24)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <ellipse rx="140" ry="140" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1.2"/>
+    <ellipse rx="95" ry="95" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1.2"/>
+    <circle r="34" fill="#0b1020" stroke="url(#accent)" stroke-width="2.5"/>
+    <circle r="7" fill="url(#accent)"/>
+    <circle cx="-171" cy="-27" r="6" fill="#38bdf8"/>
+    <circle cx="150" cy="62" r="5" fill="#a78bfa"/>
+    <!-- chip pins -->
+    <g stroke="url(#accent)" stroke-width="2.5">
+      <path d="M-14 -34v-14M0 -34v-14M14 -34v-14M-14 34v14M0 34v14M14 34v14M-34 -14h-14M-34 0h-14M-34 14h-14M34 -14h14M34 0h14M34 14h14"/>
+    </g>
+  </g>
+
+  <text x="64" y="128" fill="#ffffff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1">Danial Parviz</text>
+  <rect x="66" y="146" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="196" fill="#cbd5e1" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27">Computer Engineer · UT Dallas · Expected May 2027</text>
+  <text x="64" y="236" fill="#94a3b8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21">Embedded systems  ·  FPGA acceleration  ·  Avionics  ·  Edge AI</text>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="64" y="262" width="196" height="32" rx="16" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="162" y="283" fill="#7dd3fc" text-anchor="middle">NASA L'SPACE alumnus</text>
+    <rect x="274" y="262" width="186" height="32" rx="16" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.6"/>
+    <text x="367" y="283" fill="#c4b5fd" text-anchor="middle">EACAS Lab research</text>
+    <rect x="474" y="262" width="204" height="32" rx="16" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="576" y="283" fill="#6ee7b7" text-anchor="middle">AIAA Comet Rocketry</text>
+  </g>
+</svg>
